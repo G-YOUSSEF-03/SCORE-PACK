@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="frontend/src/assets/logo-score-pack.png" alt="SCORE PACK" width="240" />
+  <img src="score-pack-logo.svg" alt="SCORE PACK" width="240" />
 </p>
 
 <h1 align="center">SCORE PACK</h1>
